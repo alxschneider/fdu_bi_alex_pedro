@@ -1,0 +1,18 @@
+table 'Legal Type'
+
+	column legal_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: legal_type
+
+	column description
+		dataType: string
+		summarizeBy: none
+		sourceColumn: description
+
+	partition 'Legal Type' = entity
+		mode: directLake
+		source
+			entityName: gold_dim_legal_type
+			expressionSource: OneLake
+

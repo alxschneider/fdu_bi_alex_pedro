@@ -1,0 +1,20 @@
+relationship Fact_Year
+	fromColumn: Fact.year
+	toColumn: Year.year
+
+relationship Fact_LegalType
+	fromColumn: Fact.legal_type
+	toColumn: 'Legal Type'.legal_type
+
+relationship Fact_Neighbourhood
+	fromColumn: Fact.neighbourhood_code
+	toColumn: Neighbourhood.neighbourhood_code
+
+relationship Fact_Zoning
+	fromColumn: Fact.zoning_key
+	toColumn: Zoning.zoning_key
+
+relationship Fact_Property
+	fromColumn: Fact.folio
+	toColumn: Property.folio
+

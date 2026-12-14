@@ -1,0 +1,14 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+
+annotation PBI_ProTooling = ["DirectLake"]
+
+ref table Year
+ref table 'Legal Type'
+ref table Neighbourhood
+ref table Zoning
+ref table Property
+ref table Fact
+

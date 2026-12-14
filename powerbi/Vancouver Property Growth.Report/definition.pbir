@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/FDU-Data-Vancouver-House-Data;initial catalog=\"Vancouver Property Growth\";integrated security=ClaimsToken;semanticmodelid=0d6d8538-41e1-402f-ae8f-756ac9b06be5"
+    }
+  }
+}

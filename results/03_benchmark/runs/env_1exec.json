@@ -1,0 +1,15 @@
+{
+  "run_at": "2026-12-14T03:40:31.671225+00:00",
+  "spark_version": "3.5.5.5.4.20261106.1",
+  "executors": 1,
+  "executor_cores": "8",
+  "executor_memory": "56g",
+  "driver_cores": "8",
+  "driver_memory": "56g",
+  "dynamic_allocation": "false",
+  "default_shuffle_partitions": "200",
+  "adaptive_enabled": "true",
+  "driver_cpu_count": 8,
+  "driver_ram_gb": 62.5,
+  "pandas_version": "2.1.4"
+}

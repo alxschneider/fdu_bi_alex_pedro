@@ -1,0 +1,86 @@
+table Fact
+
+	measure Records = COUNTROWS('Fact')
+		formatString: #,0
+
+	measure Properties = DISTINCTCOUNT('Fact'[folio])
+		formatString: #,0
+
+	measure 'Median Land Value' = MEDIAN('Fact'[current_land_value])
+		formatString: $#,0
+
+	measure 'Mean Land Share' = AVERAGE('Fact'[land_share])
+		formatString: 0.00
+
+	measure 'Panel Median Land Index' = CALCULATE(MEDIAN('Fact'[land_index_2006]), 'Property'[in_panel] = TRUE())
+		formatString: 0.00
+
+	measure 'LAND Median Index 2026' = CALCULATE(MEDIAN('Fact'[land_index_2006]), 'Year'[year] = 2026, 'Legal Type'[legal_type] = "LAND")
+		formatString: 0.00
+
+	column folio
+		dataType: string
+		summarizeBy: none
+		sourceColumn: folio
+
+	column year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: year
+
+	column legal_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: legal_type
+
+	column neighbourhood_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: neighbourhood_code
+
+	column zoning_key
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: zoning_key
+
+	column current_land_value
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: current_land_value
+
+	column current_improvement_value
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: current_improvement_value
+
+	column total_value
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: total_value
+
+	column land_share
+		dataType: double
+		summarizeBy: none
+		sourceColumn: land_share
+
+	column tax_levy
+		dataType: double
+		summarizeBy: none
+		sourceColumn: tax_levy
+
+	column land_index_2006
+		dataType: double
+		summarizeBy: none
+		sourceColumn: land_index_2006
+
+	column cluster
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: cluster
+
+	partition Fact = entity
+		mode: directLake
+		source
+			entityName: gold_fact_property_year
+			expressionSource: OneLake
+

@@ -1,0 +1,23 @@
+table Zoning
+
+	column zoning_district
+		dataType: string
+		summarizeBy: none
+		sourceColumn: zoning_district
+
+	column zoning_classification
+		dataType: string
+		summarizeBy: none
+		sourceColumn: zoning_classification
+
+	column zoning_key
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: zoning_key
+
+	partition Zoning = entity
+		mode: directLake
+		source
+			entityName: gold_dim_zoning
+			expressionSource: OneLake
+

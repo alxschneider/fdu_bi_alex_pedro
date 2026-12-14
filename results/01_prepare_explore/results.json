@@ -1,0 +1,48 @@
+{
+  "run_at": "2026-12-14T01:10:31.822071+00:00",
+  "spark_version": "3.5.5.5.4.20261106.1",
+  "bronze_mb": 329.0,
+  "raw_rows": 4255213,
+  "rows_after_union": 4255213,
+  "duplicate_keys_removed": 0,
+  "silver_rows": 4255213,
+  "year_built_invalid": 15421,
+  "rows_without_land_value": 53410,
+  "rows_legal_type_other": 13657,
+  "distinct_properties": 235417,
+  "year_built_before_1850": 693,
+  "year_built_after_report_year": 14728,
+  "latest_year": 2026,
+  "latest_year_pct_missing_land_value": 2.3,
+  "latest_year_pct_missing_year_built": 5.9,
+  "zoning_provenance": [
+    {
+      "period": "2006-2020",
+      "properties": 214698,
+      "properties_with_zoning_change": 1085,
+      "pct_changed": 0.505
+    },
+    {
+      "period": "2021-2026",
+      "properties": 227473,
+      "properties_with_zoning_change": 94156,
+      "pct_changed": 41.392
+    }
+  ],
+  "nbhd_growth_ratio_min": {
+    "neighbourhood_code": "028",
+    "index_2006": 1.7382
+  },
+  "nbhd_growth_ratio_max": {
+    "neighbourhood_code": "018",
+    "index_2006": 6.7156
+  },
+  "records_2006": {
+    "LAND": 89998,
+    "STRATA": 79943
+  },
+  "records_latest": {
+    "LAND": 89533,
+    "STRATA": 139127
+  }
+}

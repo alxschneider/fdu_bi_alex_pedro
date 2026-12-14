@@ -1,0 +1,11 @@
+segment,attribute,test,statistic,p_value,effect_size,effect_measure,n,p_bonferroni
+LAND,zoning_class_legacy,chi-square,87082.54674231357,0.0,0.5917284213868574,Cramer's V,82902,0.0
+LAND,neighbourhood_code,chi-square,102693.28816167105,0.0,0.6425810273862568,Cramer's V,82902,0.0
+LAND,building_age_2026,Kruskal-Wallis,658.0352724684352,2.6374198570390194e-142,0.007977436305348067,epsilon squared,82115,2.6374198570390195e-141
+LAND,land_share_2006,Kruskal-Wallis,1502.4030477526185,0.0,0.01808732475756494,epsilon squared,82902,0.0
+LAND,land_value_2006,Kruskal-Wallis,40050.803525986914,0.0,0.48309734283079103,epsilon squared,82902,0.0
+STRATA,zoning_class_legacy,chi-square,11966.854469859794,0.0,0.39650806567271124,Cramer's V,76116,0.0
+STRATA,neighbourhood_code,chi-square,24223.953056495502,0.0,0.5641776960513755,Cramer's V,76105,0.0
+STRATA,building_age_2026,Kruskal-Wallis,6980.146747670601,0.0,0.09173552159821503,epsilon squared,76081,0.0
+STRATA,land_share_2006,Kruskal-Wallis,2528.642345443293,0.0,0.0332086389552946,epsilon squared,76116,0.0
+STRATA,land_value_2006,Kruskal-Wallis,1760.1807777611543,0.0,0.023112446826617367,epsilon squared,76116,0.0

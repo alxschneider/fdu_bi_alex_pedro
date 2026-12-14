@@ -1,0 +1,5 @@
+segment,rows,columns,previous_land_value_type,has_note
+property-tax-report-2006-2010,892028,29,string,False
+property-tax-report-2011-2015,976762,29,bigint,False
+property-tax-report-2016-2019,832969,29,bigint,False
+property-tax-report,1553454,30,bigint,True

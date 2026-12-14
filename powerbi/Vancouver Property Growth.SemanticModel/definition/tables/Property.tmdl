@@ -1,0 +1,108 @@
+table Property
+
+	measure 'Panel Properties' = CALCULATE(COUNTROWS('Property'), 'Property'[in_panel] = TRUE())
+		formatString: #,0
+
+	measure 'Median CAGR' = CALCULATE(MEDIAN('Property'[cagr]), 'Property'[in_panel] = TRUE())
+		formatString: 0.0%
+
+	measure 'Median Land Share 2006' = CALCULATE(MEDIAN('Property'[land_share_2006]), 'Property'[in_panel] = TRUE())
+		formatString: 0.00
+
+	measure 'Log Change 2017-20' = CALCULATE(AVERAGE('Property'[drop_17_20]), 'Property'[in_panel] = TRUE())
+		formatString: 0.00
+
+	measure 'Log Growth per Year 2020-26' = CALCULATE(AVERAGE('Property'[g_recovery]), 'Property'[in_panel] = TRUE())
+		formatString: 0.000
+
+	column folio
+		dataType: string
+		summarizeBy: none
+		sourceColumn: folio
+
+	column legal_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: legal_type
+
+	column n_years
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: n_years
+
+	column g_boom
+		dataType: double
+		summarizeBy: none
+		sourceColumn: g_boom
+
+	column drop_17_20
+		dataType: double
+		summarizeBy: none
+		sourceColumn: drop_17_20
+
+	column g_recovery
+		dataType: double
+		summarizeBy: none
+		sourceColumn: g_recovery
+
+	column volatility
+		dataType: double
+		summarizeBy: none
+		sourceColumn: volatility
+
+	column peak_year
+		dataType: double
+		summarizeBy: none
+		sourceColumn: peak_year
+
+	column cagr
+		dataType: double
+		summarizeBy: none
+		sourceColumn: cagr
+
+	column cluster
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: cluster
+
+	column tercile
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: tercile
+
+	column is_test
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_test
+
+	column neighbourhood_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: neighbourhood_code
+
+	column zoning_class_legacy
+		dataType: string
+		summarizeBy: none
+		sourceColumn: zoning_class_legacy
+
+	column year_built
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: year_built
+
+	column land_share_2006
+		dataType: double
+		summarizeBy: none
+		sourceColumn: land_share_2006
+
+	column in_panel
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: in_panel
+
+	partition Property = entity
+		mode: directLake
+		source
+			entityName: gold_dim_property
+			expressionSource: OneLake
+

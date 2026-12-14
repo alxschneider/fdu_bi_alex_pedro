@@ -1,0 +1,16 @@
+# data and local state
+data/
+*.parquet
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# office temp files
+~$*
+
+# editor
+.vscode/

@@ -1,0 +1,202 @@
+{
+  "config": "{\"version\": \"5.50\", \"themeCollection\": {}, \"activeSectionIndex\": 0, \"settings\": {\"useStylableVisualContainerHeader\": true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "STRATA trajectories",
+      "displayOption": 1,
+      "filters": "[{\"name\": \"53fdac87b5d04e4c938d\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"Property\"}}, \"Property\": \"legal_type\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"t\", \"Entity\": \"Property\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"legal_type\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'STRATA'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]",
+      "height": 720.00,
+      "name": "14b0aa2abd51451d9f06",
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"3341c0fa0edd45958744\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 680, \"y\": 100, \"z\": 0, \"width\": 580, \"height\": 330}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Property.cluster\"}, {\"queryRef\": \"Property.Panel Properties\"}, {\"queryRef\": \"Property.Median CAGR\"}, {\"queryRef\": \"Property.Log Change 2017-20\"}, {\"queryRef\": \"Property.Log Growth per Year 2020-26\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cluster\"}, \"Name\": \"Property.cluster\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Panel Properties\"}, \"Name\": \"Property.Panel Properties\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Median CAGR\"}, \"Name\": \"Property.Median CAGR\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Log Change 2017-20\"}, \"Name\": \"Property.Log Change 2017-20\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Log Growth per Year 2020-26\"}, \"Name\": \"Property.Log Growth per Year 2020-26\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cluster profile (log changes: mean over properties)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 330.00,
+          "width": 580.00,
+          "x": 680.00,
+          "y": 100.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"d0be7df13b6d43f4ab41\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 445, \"z\": 0, \"width\": 610, \"height\": 260}}], \"singleVisual\": {\"visualType\": \"hundredPercentStackedBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Property.cluster\"}], \"Y\": [{\"queryRef\": \"Property.Panel Properties\"}], \"Series\": [{\"queryRef\": \"Property.zoning_class_legacy\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cluster\"}, \"Name\": \"Property.cluster\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Panel Properties\"}, \"Name\": \"Property.Panel Properties\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"zoning_class_legacy\"}, \"Name\": \"Property.zoning_class_legacy\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Zoning class (2020 snapshot) by cluster'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 610.00,
+          "x": 20.00,
+          "y": 445.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"d3f25af0b04a4cc38fc3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 100, \"z\": 0, \"width\": 640, \"height\": 330}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Year.year\"}], \"Y\": [{\"queryRef\": \"Fact.Panel Median Land Index\"}], \"Series\": [{\"queryRef\": \"Property.cluster\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Year\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Fact\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"year\"}, \"Name\": \"Year.year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Panel Median Land Index\"}, \"Name\": \"Fact.Panel Median Land Index\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"cluster\"}, \"Name\": \"Property.cluster\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Median land value index by cluster (2006 = 1)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 330.00,
+          "width": 640.00,
+          "x": 20.00,
+          "y": 100.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"d6a41604de1147f094ce\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 445, \"z\": 0, \"width\": 610, \"height\": 260}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Property.neighbourhood_code\"}], \"Y\": [{\"queryRef\": \"Property.Median CAGR\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"neighbourhood_code\"}, \"Name\": \"Property.neighbourhood_code\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Median CAGR\"}, \"Name\": \"Property.Median CAGR\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Median CAGR by neighbourhood (panel properties)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 610.00,
+          "x": 650.00,
+          "y": 445.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"e13d75405190418db9f0\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 10, \"z\": 0, \"width\": 1240, \"height\": 45}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"STRATA: growth trajectories found by K-means (constant 21-year panel)\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 45.00,
+          "width": 1240.00,
+          "x": 20.00,
+          "y": 10.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"e4de56f4d3fc46eba726\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 52, \"z\": 0, \"width\": 1240, \"height\": 40}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Two trajectories that move together until 2019: C1 (mostly Comprehensive Development zones) stalls, C2 keeps growing until 2024.\", \"textStyle\": {\"fontSize\": \"11pt\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 40.00,
+          "width": 1240.00,
+          "x": 20.00,
+          "y": 52.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "LAND trajectories",
+      "displayOption": 1,
+      "filters": "[{\"name\": \"0d0b29fbcb3d4646b647\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"Property\"}}, \"Property\": \"legal_type\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"t\", \"Entity\": \"Property\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t\"}}, \"Property\": \"legal_type\"}}], \"Values\": [[{\"Literal\": {\"Value\": \"'LAND'\"}}]]}}}]}, \"type\": \"Categorical\", \"howCreated\": 1}]",
+      "height": 720.00,
+      "name": "4ce31d1342894d35ba8a",
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"1d21847109a64d2da7ea\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 52, \"z\": 0, \"width\": 1240, \"height\": 40}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Clusters are numbered by growing median CAGR. C2 and C3 are single-family land hit by the 2017-2020 correction; C1 (multi-family, CD) and C4 (commercial, industrial) kept rising until 2019.\", \"textStyle\": {\"fontSize\": \"11pt\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 40.00,
+          "width": 1240.00,
+          "x": 20.00,
+          "y": 52.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"241a6e84b76c40a68601\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 445, \"z\": 0, \"width\": 610, \"height\": 260}}], \"singleVisual\": {\"visualType\": \"hundredPercentStackedBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Property.cluster\"}], \"Y\": [{\"queryRef\": \"Property.Panel Properties\"}], \"Series\": [{\"queryRef\": \"Property.zoning_class_legacy\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cluster\"}, \"Name\": \"Property.cluster\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Panel Properties\"}, \"Name\": \"Property.Panel Properties\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"zoning_class_legacy\"}, \"Name\": \"Property.zoning_class_legacy\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Zoning class (2020 snapshot) by cluster'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 610.00,
+          "x": 20.00,
+          "y": 445.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"83ccbc446a03464fa6dc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 100, \"z\": 0, \"width\": 640, \"height\": 330}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Year.year\"}], \"Y\": [{\"queryRef\": \"Fact.Panel Median Land Index\"}], \"Series\": [{\"queryRef\": \"Property.cluster\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Year\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Fact\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"year\"}, \"Name\": \"Year.year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Panel Median Land Index\"}, \"Name\": \"Fact.Panel Median Land Index\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"cluster\"}, \"Name\": \"Property.cluster\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Median land value index by cluster (2006 = 1)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 330.00,
+          "width": 640.00,
+          "x": 20.00,
+          "y": 100.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"87640307f682425eb1ea\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 680, \"y\": 100, \"z\": 0, \"width\": 580, \"height\": 330}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Property.cluster\"}, {\"queryRef\": \"Property.Panel Properties\"}, {\"queryRef\": \"Property.Median CAGR\"}, {\"queryRef\": \"Property.Log Change 2017-20\"}, {\"queryRef\": \"Property.Log Growth per Year 2020-26\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"cluster\"}, \"Name\": \"Property.cluster\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Panel Properties\"}, \"Name\": \"Property.Panel Properties\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Median CAGR\"}, \"Name\": \"Property.Median CAGR\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Log Change 2017-20\"}, \"Name\": \"Property.Log Change 2017-20\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Log Growth per Year 2020-26\"}, \"Name\": \"Property.Log Growth per Year 2020-26\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Cluster profile (log changes: mean over properties)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 330.00,
+          "width": 580.00,
+          "x": 680.00,
+          "y": 100.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"ced096b40226471e9b1a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 10, \"z\": 0, \"width\": 1240, \"height\": 45}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"LAND: growth trajectories found by K-means (constant 21-year panel)\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 45.00,
+          "width": 1240.00,
+          "x": 20.00,
+          "y": 10.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"ed0ad0cab3f44acebf6d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 445, \"z\": 0, \"width\": 610, \"height\": 260}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Property.neighbourhood_code\"}], \"Y\": [{\"queryRef\": \"Property.Median CAGR\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"neighbourhood_code\"}, \"Name\": \"Property.neighbourhood_code\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Median CAGR\"}, \"Name\": \"Property.Median CAGR\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Median CAGR by neighbourhood (panel properties)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 610.00,
+          "x": 650.00,
+          "y": 445.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "a7546084a4ff4cc6ad65",
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"04349190df3f4ad89646\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 860, \"y\": 65, \"z\": 0, \"width\": 400, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Property.Panel Properties\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Property\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Panel Properties\"}, \"Name\": \"Property.Panel Properties\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Properties in the constant panel'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 110.00,
+          "width": 400.00,
+          "x": 860.00,
+          "y": 65.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"3ead886cfb724d03b831\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 10, \"z\": 0, \"width\": 1240, \"height\": 45}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Vancouver Property Tax Report 2006-2026: uneven growth of assessed land values\", \"textStyle\": {\"fontSize\": \"20pt\", \"fontWeight\": \"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 45.00,
+          "width": 1240.00,
+          "x": 20.00,
+          "y": 10.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"90e34f20dc864dccb33a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 660, \"y\": 190, \"z\": 0, \"width\": 600, \"height\": 510}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Neighbourhood.neighbourhood_code\"}], \"Y\": [{\"queryRef\": \"Fact.LAND Median Index 2026\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Neighbourhood\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Fact\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"neighbourhood_code\"}, \"Name\": \"Neighbourhood.neighbourhood_code\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"LAND Median Index 2026\"}, \"Name\": \"Fact.LAND Median Index 2026\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'LAND: median 2026 value index by neighbourhood (2006 = 1)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 510.00,
+          "width": 600.00,
+          "x": 660.00,
+          "y": 190.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"a09f9cbf58ae47ab96cc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 190, \"z\": 0, \"width\": 620, \"height\": 510}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Year.year\"}], \"Y\": [{\"queryRef\": \"Fact.Median Land Value\"}], \"Series\": [{\"queryRef\": \"Legal Type.legal_type\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Year\", \"Type\": 0}, {\"Name\": \"t1\", \"Entity\": \"Fact\", \"Type\": 0}, {\"Name\": \"t2\", \"Entity\": \"Legal Type\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"year\"}, \"Name\": \"Year.year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t1\"}}, \"Property\": \"Median Land Value\"}, \"Name\": \"Fact.Median Land Value\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t2\"}}, \"Property\": \"legal_type\"}, \"Name\": \"Legal Type.legal_type\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Median land value by year and legal type'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 510.00,
+          "width": 620.00,
+          "x": 20.00,
+          "y": 190.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"b8a92bfaa7f24103a7d2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 440, \"y\": 65, \"z\": 0, \"width\": 400, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact.Properties\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Fact\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Properties\"}, \"Name\": \"Fact.Properties\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Distinct properties'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 110.00,
+          "width": 400.00,
+          "x": 440.00,
+          "y": 65.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\": \"e2e000f2bded4965a875\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 65, \"z\": 0, \"width\": 400, \"height\": 110}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Fact.Records\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"t0\", \"Entity\": \"Fact\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"t0\"}}, \"Property\": \"Records\"}, \"Name\": \"Fact.Records\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Property-year records'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 110.00,
+          "width": 400.00,
+          "x": 20.00,
+          "y": 65.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}
