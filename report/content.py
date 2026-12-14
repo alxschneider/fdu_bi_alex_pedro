@@ -363,10 +363,10 @@ BODY = [
           "questions, the dataset, the methods and the experiment design come from our Deliverable 1. We reviewed "
           "the generated code and checked the reported numbers against the notebook outputs."),
     ("table", "Task distribution.", ["Team member", "Responsibilities"],
-     [["Pedro Lucas Gois Costa", "[CONFIRM BEFORE SUBMITTING] Trajectory clustering experiment (E1): feature "
+     [["Pedro Lucas Gois Costa", "Trajectory clustering experiment (E1): feature "
                                  "definition, model selection, cluster profiles and interpretation; "
                                  "visualizations; report sections 4, 5 (RQ1) and 7."],
-      ["Alexandre Schneider", "[CONFIRM BEFORE SUBMITTING] Fabric environment and ingestion; bronze, silver and "
+      ["Alexandre Schneider", "Fabric environment and ingestion; bronze, silver and "
                               "gold pipeline; data-quality report; Spark versus pandas benchmark (E2); "
                               "repository; report sections 2, 3, 5 (RQ2) and 6."],
       ["Both", "Research questions, review of code and results, conclusions, demonstration."]],
